@@ -1,2 +1,2 @@
 # SmartGarden
-A smart garden grows plants easily with automactic care and less work
+A small smart garden projectt for CSE216 course based on ESP-32
